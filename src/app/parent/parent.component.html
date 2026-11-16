@@ -1,0 +1,3 @@
+<app-child [timer]="1" (timerStopped)="onTimerStopped($event)"></app-child>
+
+<h3 *ngIf="showSummary">סיכום: הטיימר פעל {{ totalSeconds }} שניות</h3>
