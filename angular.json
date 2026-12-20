@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "lesson1-homework": {
+    "real-estate-agency": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/lesson1-homework",
+            "outputPath": "dist/real-estate-agency",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -57,10 +57,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "lesson1-homework:build:production"
+              "buildTarget": "real-estate-agency:build:production"
             },
             "development": {
-              "buildTarget": "lesson1-homework:build:development"
+              "buildTarget": "real-estate-agency:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -68,7 +68,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "buildTarget": "lesson1-homework:build"
+            "buildTarget": "real-estate-agency:build"
           }
         },
         "test": {
@@ -93,6 +93,6 @@
     }
   },
   "cli": {
-    "analytics": false
+    "analytics": "030c2e1c-7a28-4193-ab29-b7e5b4a9403c"
   }
 }

@@ -1,15 +1,8 @@
+<nav>
+  <a routerLink="/for-sale" routerLinkActive="active">דירות למכירה</a> |
+  <a routerLink="/for-rent" routerLinkActive="active">דירות להשכרה</a> |
+  <a routerLink="/vacation" routerLinkActive="active">דירות נופש</a> |
+  <a routerLink="/register" routerLinkActive="active">הרשמה</a>
+</nav>
 
-<!-- <h1>כניסה להתקנת תוכנות לימודיות על המחשב</h1>
-תעודת זהות: <input type="text"> <br>
-האם קראת ואשרת את התקנון? <input type="checkbox" [(ngModel)]="isChecked"><br>
-<button [disabled]="!isChecked">הכנס</button>
-<app-grades></app-grades>
-<app-email></app-email> -->
-<!-- <app-electrical-products></app-electrical-products> -->
- <!-- <app-parent></app-parent> -->
-  <!-- <app-form></app-form> -->
-
-  
-    <app-yearly-summary *ngIf="userPermission === 'manager'">></app-yearly-summary>
-    <app-customer-list *ngIf="userPermission === 'secretary'">></app-customer-list>
-
+<router-outlet></router-outlet>
